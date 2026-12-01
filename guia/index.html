@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmartView — inteligência visível</title>
 <meta name="description" content="Modelo para medir se um produto se explica sozinho: diagnóstico de sistema pronto ou seçêo do PRD de um sistema novo. 6 perguntas por elemento, 10 testes de sistema, nota com número, letra e cor.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-smartview/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-smartview/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-smartview/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -140,7 +141,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/smartview" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-smartview" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -153,10 +154,10 @@
       <p class="lead">Uma rubrica para medir se um estranho entende o seu produto em 5 segundos e chega ao valor em 2 minutos. Serve para auditar o que já está no ar e para escrever o plano do que você vai construir.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/smartview" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-smartview" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner SmartView: inteligência visível, o produto que se explica sozinho"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner SmartView: inteligência visível, o produto que se explica sozinho"></figure>
   </div>
 </header>
 
@@ -169,7 +170,7 @@
   <span class="chip">O que é</span>
   <h2>Encurtar a distância entre o pensamento e o resultado</h2>
   <p class="sub">Vem aí uma enxurrada de produtos e pouquíssimos pensados. O cuidado com o que a pessoa vê é o que separa o seu.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Os seis pilares da rubrica SmartView" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Os seis pilares da rubrica SmartView" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔎 Diagnóstico</h3><p>Para sistema pronto: teste dos 5 segundos, caminho até o primeiro valor cronometrado, inventário de elementos e plano de correçêo de no máximo 7 itens.</p></div>
     <div class="card"><h3>📝 Seçêo do PRD</h3><p>Para sistema em desenvolvimento: 10 portões que dizem se vale construir e requisitos de experiência testáveis, com critério de pronto da versêo 1.</p></div>
@@ -222,7 +223,7 @@
   <h2>O que você precisa</h2>
   <p class="sub">Para usar no papel, nada. Para o agente rodar sozinho, a skill e um navegador.</p>
   <div class="grid g3">
-    <div class="card"><h3>📄 Uso manual</h3><p>Um editor de texto. Os modelos estêo em Markdown na pasta <code>modelo/</code>.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/smartview</span></pre></div>
+    <div class="card"><h3>📄 Uso manual</h3><p>Um editor de texto. Os modelos estêo em Markdown na pasta <code>modelo/</code>.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-smartview</span></pre></div>
     <div class="card"><h3>🤖 Claude Code</h3><p>Copie a skill para a pasta de skills do usuário.</p><pre><span class="k">cp -r</span> arckhe-smartview/skill/smartview ~/.claude/skills/</pre></div>
     <div class="card"><h3>🧠 Codex</h3><p>O Codex lê skills da pasta de agentes do usuário.</p><pre><span class="k">cp -r</span> arckhe-smartview/skill/smartview ~/.agents/skills/</pre></div>
   </div>
@@ -307,7 +308,7 @@ SmartView ≥ 75 (B · verde-claro), com S1 = 10 e S6 = 10</pre>
   <div class="wrap">
     <div class="pill">Markdown</div><div class="pill">Claude Code</div><div class="pill">Codex</div>
     <p style="margin-top:18px">SmartView · inteligência visível ·
-      <a href="https://github.com/linnoff88-dev/smartview">linnoff88-dev/smartview</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-smartview">linnoff88-dev/smartview</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
@@ -326,7 +327,7 @@ SmartView ≥ 75 (B · verde-claro), com S1 = 10 e S6 = 10</pre>
   (function(){
     var TESTS=['S1 · Um estranho entende em 5 segundos','S2 · A açêo muda conforme a entrada','S3 · Reage em menos de 300 ms','S4 · A espera mostra checagens','S5 · Mostra valor antes de pedir e-mail','S6 · Valor provado em 2 minutos','S7 · Resultado com número, nota e cor','S8 · Logado cai no próprio espaço','S9 · Só os logins necessários','S10 · Padrões emprestados do nicho'];
     var OPT=[['0','falha'],['5','parcial'],['10','passa']];
-    var FAIXAS=[[90,'A','verde','#22c55e','Se explica sozinho. Mexer pouco.'],[75,'B','verde-claro','#84cc16','Bom; alguns pontos de atrito.'],[60,'C','âmbar','#E2A23B','Funciona, mas pede explicaçêo.'],[40,'D','laranja','#f97316','A pessoa precisa de tutorial para chegar ao valor.'],[0,'E','vermelho','#ef4444','Recursos nêo vêo salvar: um estranho nêo entende em 5 s.']];
+    var FAIXAS=[[90,'A','verde','#22c55e','Se explica sozinho. Mexer pouco.'],[75,'B','verde-claro','#84cc16','Bom; alguns pontos de atrito.'],[60,'C','âmbar','#6C67BD','Funciona, mas pede explicaçêo.'],[40,'D','laranja','#f97316','A pessoa precisa de tutorial para chegar ao valor.'],[0,'E','vermelho','#ef4444','Recursos nêo vêo salvar: um estranho nêo entende em 5 s.']];
     var box=document.getElementById('tests');
     TESTS.forEach(function(nome,i){
       var r=document.createElement('label'); r.className='row';

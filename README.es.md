@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![SmartView — inteligencia visible](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![SmartView — inteligencia visible](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-smartview/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ SmartView es un modelo en texto, listo para copiar, que mide si un producto digi
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso + calculadora de nota): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso + calculadora de nota): **https://linnoff88-dev.github.io/arckhe-smartview/guia/es/**
 
 ## Qué hay aquí
 
@@ -25,7 +25,7 @@ Guía completa (landing + paso a paso + calculadora de nota): **https://linnoff8
 ## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/smartview
+git clone https://github.com/linnoff88-dev/arckhe-smartview
 cp -r arckhe-smartview/skill/smartview ~/.claude/skills/   # Claude Code
 cp -r arckhe-smartview/skill/smartview ~/.agents/skills/   # Codex
 ```
