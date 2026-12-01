@@ -1,8 +1,8 @@
 ï»¿# SmartView ê¢â¬â inteligêÂªncia visêÂ­vel
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -26,14 +26,14 @@ Guia completo (landing + passo a passo + calculadora de nota): **https://linnoff
 | [`modelo/diagnostico.md`](modelo/diagnostico.md) | Modelo para auditar um sistema pronto |
 | [`modelo/prd-secao.md`](modelo/prd-secao.md) | Bloco para colar no PRD/plano: 10 portêÂµes de oportunidade + requisitos de experiêÂªncia + critêÂ©rio de pronto |
 | [`exemplos/diagnostico-exemplo.md`](exemplos/diagnostico-exemplo.md) | DiagnêÂ³stico preenchido (sistema fictêÂ­cio) |
-| [`skill/smartview/SKILL.md`](skill/smartview/SKILL.md) | Skill para Claude Code / Codex rodar o diagnêÂ³stico ou escrever a seêÂ§êÂ£o do PRD |
+| [`skill/arckhe-smartview/SKILL.md`](skill/arckhe-smartview/SKILL.md) | Skill para Claude Code / Codex rodar o diagnêÂ³stico ou escrever a seêÂ§êÂ£o do PRD |
 
 ## Uso rêÂ¡pido
 
 ```bash
 git clone https://github.com/linnoff88-dev/smartview
-cp -r smartview/skill/smartview ~/.claude/skills/   # Claude Code
-cp -r smartview/skill/smartview ~/.agents/skills/   # Codex
+cp -r arckhe-smartview/skill/smartview ~/.claude/skills/   # Claude Code
+cp -r arckhe-smartview/skill/smartview ~/.agents/skills/   # Codex
 ```
 
 Depois, no agente:
@@ -52,6 +52,6 @@ Projeto aberto do [ARCKHÉ AI](https://ARCKHÉ AI). LicenêÂ§a MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

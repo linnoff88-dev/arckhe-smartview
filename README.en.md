@@ -20,14 +20,14 @@ Full guide (landing + step by step + score calculator): **https://linnoff88-dev.
 | [`modelo/diagnostico.md`](modelo/diagnostico.md) (in Portuguese) | Template for auditing a finished system |
 | [`modelo/prd-secao.md`](modelo/prd-secao.md) (in Portuguese) | Block to paste into the PRD/plan: 10 opportunity gates + experience requirements + done criterion |
 | [`exemplos/diagnostico-exemplo.md`](exemplos/diagnostico-exemplo.md) (in Portuguese) | A filled-in audit (fictional system) |
-| [`skill/smartview/SKILL.md`](skill/smartview/SKILL.md) | Skill for Claude Code / Codex to run the audit or write the PRD section |
+| [`skill/arckhe-smartview/SKILL.md`](skill/arckhe-smartview/SKILL.md) | Skill for Claude Code / Codex to run the audit or write the PRD section |
 
 ## Quick start
 
 ```bash
 git clone https://github.com/linnoff88-dev/smartview
-cp -r smartview/skill/smartview ~/.claude/skills/   # Claude Code
-cp -r smartview/skill/smartview ~/.agents/skills/   # Codex
+cp -r arckhe-smartview/skill/smartview ~/.claude/skills/   # Claude Code
+cp -r arckhe-smartview/skill/smartview ~/.agents/skills/   # Codex
 ```
 
 Then, in the agent:

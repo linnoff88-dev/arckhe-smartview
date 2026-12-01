@@ -223,8 +223,8 @@
   <p class="sub">To use it on paper, nothing. For the agent to run on its own, the skill and a browser.</p>
   <div class="grid g3">
     <div class="card"><h3>📄 Manual use</h3><p>A text editor. The models are Markdown files in the <code>modelo/</code> folder (in Portuguese).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/smartview</span></pre></div>
-    <div class="card"><h3>🤖 Claude Code</h3><p>Copy the skill into the user's skills folder.</p><pre><span class="k">cp -r</span> smartview/skill/smartview ~/.claude/skills/</pre></div>
-    <div class="card"><h3>🧠 Codex</h3><p>Codex reads skills from the user's agents folder.</p><pre><span class="k">cp -r</span> smartview/skill/smartview ~/.agents/skills/</pre></div>
+    <div class="card"><h3>🤖 Claude Code</h3><p>Copy the skill into the user's skills folder.</p><pre><span class="k">cp -r</span> arckhe-smartview/skill/smartview ~/.claude/skills/</pre></div>
+    <div class="card"><h3>🧠 Codex</h3><p>Codex reads skills from the user's agents folder.</p><pre><span class="k">cp -r</span> arckhe-smartview/skill/smartview ~/.agents/skills/</pre></div>
   </div>
 </div></section>
 
@@ -265,7 +265,7 @@ One-line promise: <span class="s">"________________"</span></pre>
   <div class="step"><div class="b">5</div><div>
     <h3>For a new system: paste the section into the PRD</h3>
     <p>Copy <code>modelo/prd-secao.md</code> into your plan. Part A (10 gates) tells you whether it is worth building; part B becomes testable requirements; part C is the done criterion for version 1.</p>
-<pre><span class="k">cat</span> smartview/modelo/prd-secao.md <span class="k">&gt;&gt;</span> docs/PRD.md
+<pre><span class="k">cat</span> arckhe-smartview/modelo/prd-secao.md <span class="k">&gt;&gt;</span> docs/PRD.md
 <span class="c"># or ask the agent:</span>
 <span class="k">add the smartview section to</span> <span class="s">docs/PRD.md</span>; whatever the plan doesn't answer, mark as an open question</pre>
   </div></div>
