@@ -41,4 +41,4 @@ Then, in the agent:
 
 ---
 
-An open project of [ARCKHÉ AI](https://ARCKHÉ AI). MIT License.
+An open project of [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). MIT License.

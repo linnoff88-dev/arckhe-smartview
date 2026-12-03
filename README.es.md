@@ -41,4 +41,4 @@ Después, en el agente:
 
 ---
 
-Proyecto abierto de [ARCKHÉ AI](https://ARCKHÉ AI). Licencia MIT.
+Proyecto abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Licencia MIT.
