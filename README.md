@@ -20,7 +20,7 @@ Guia completo (landing + passo a passo + calculadora de nota): **https://linnoff
 | [`modelo/diagnostico.md`](modelo/diagnostico.md) | Modelo para auditar um sistema pronto |
 | [`modelo/prd-secao.md`](modelo/prd-secao.md) | Bloco para colar no PRD/plano: 10 portões de oportunidade + requisitos de experiência + critério de pronto |
 | [`exemplos/diagnostico-exemplo.md`](exemplos/diagnostico-exemplo.md) | Diagnóstico preenchido (sistema fictício) |
-| [`https://linnoff88-dev.github.io/arckhe-smartview/`](https://linnoff88-dev.github.io/arckhe-smartview/) | Skill para Claude Code / Codex rodar o diagnóstico ou escrever a seção do PRD |
+| [`https://linnoff88-dev.github.io/arckhe-smartview/](https://linnoff88-dev.github.io/arckhe-smartview/) | Skill para Claude Code / Codex rodar o diagnóstico ou escrever a seção do PRD |
 
 ## Uso rápido
 
@@ -41,4 +41,4 @@ Depois, no agente:
 
 ---
 
-Projeto aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-smartview). Licença MIT.
+Projeto aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-smartview/). Licença MIT.

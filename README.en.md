@@ -20,7 +20,7 @@ Full guide (landing + step by step + score calculator): **https://linnoff88-dev.
 | [`modelo/diagnostico.md`](modelo/diagnostico.md) (in Portuguese) | Template for auditing a finished system |
 | [`modelo/prd-secao.md`](modelo/prd-secao.md) (in Portuguese) | Block to paste into the PRD/plan: 10 opportunity gates + experience requirements + done criterion |
 | [`exemplos/diagnostico-exemplo.md`](exemplos/diagnostico-exemplo.md) (in Portuguese) | A filled-in audit (fictional system) |
-| [`https://linnoff88-dev.github.io/arckhe-smartview/`](https://linnoff88-dev.github.io/arckhe-smartview/) | Skill for Claude Code / Codex to run the audit or write the PRD section |
+| [`https://linnoff88-dev.github.io/arckhe-smartview/](https://linnoff88-dev.github.io/arckhe-smartview/) | Skill for Claude Code / Codex to run the audit or write the PRD section |
 
 ## Quick start
 

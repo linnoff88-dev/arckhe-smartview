@@ -20,7 +20,7 @@ Guía completa (landing + paso a paso + calculadora de nota): **https://linnoff8
 | [`modelo/diagnostico.md`](modelo/diagnostico.md) (en portugués) | Modelo para auditar un sistema terminado |
 | [`modelo/prd-secao.md`](modelo/prd-secao.md) (en portugués) | Bloque para pegar en el PRD/plan: 10 compuertas de oportunidad + requisitos de experiencia + criterio de terminado |
 | [`exemplos/diagnostico-exemplo.md`](exemplos/diagnostico-exemplo.md) (en portugués) | Diagnóstico completado (sistema ficticio) |
-| [`https://linnoff88-dev.github.io/arckhe-smartview/`](https://linnoff88-dev.github.io/arckhe-smartview/) (en portugués) | Skill para que Claude Code / Codex ejecute el diagnóstico o escriba la sección del PRD |
+| [`https://linnoff88-dev.github.io/arckhe-smartview/](https://linnoff88-dev.github.io/arckhe-smartview/) (en portugués) | Skill para que Claude Code / Codex ejecute el diagnóstico o escriba la sección del PRD |
 
 ## Uso rápido
 
